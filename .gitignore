@@ -179,3 +179,25 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Data (raw and processed should NOT be tracked)
+data/raw/
+data/processed/
+
+# Model outputs / artifacts
+results/
+*.pkl
+*.joblib
+*.h5
+
+# Model outputs / artifacts
+*.pkl
+*.joblib
+*.h5
+
+# OS files (optional, but harmless)
+.DS_Store
+Thumbs.db
+
+# IDE (optional if already covered, but OK to keep)
+.vscode/
